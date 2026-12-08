@@ -1,22 +1,22 @@
 {
-  "tag_name": "v1.3.1",
-  "name": "AuraTV v1.3.1 (直播实时弹幕 · 影视聚合升级 · 三端棱镜视觉统一)",
-  "body": "## AuraTV v1.3.1 · 直播实时弹幕 & 三端视觉全面统一\n- **三平台直播实时弹幕**：斗鱼直播（WSS 彩色弹幕）、B站直播（彩色弹幕 / SC / 礼物）、抖音直播（实时聊天 / 礼物）全面支持 60fps 滚动弹幕同步与一键开关。\n- **人人资源无缝并入影视板块**：隐藏独立「人人」栏目，美剧/韩剧/华语剧等高清专线资源自动聚合至「影视」搜索与分类。\n- **彻底移除 YouTube**：全端与网页预览移除 YouTube 栏目及残留入口。\n- **三端 Logo 图标与配色统一**：TV / 手机 / 平板 / 桌面预览顶栏左侧全部更换为三色棱镜 App 图标，统一采用「棱镜极夜 / 棱镜瓷白」配色，手机端对齐 TV 悬浮玻璃影院布局。",
+  "tag_name": "v1.3.2",
+  "name": "AuraTV v1.3.2 (液态玻璃全屏浮层 · VsTV 电视直播升级 · 移动端精炼)",
+  "body": "## AuraTV v1.3.2 · 液态玻璃浮层 & VsTV 电视直播升级\n- **VsTV 风格电视直播中心**：支持自定义添加/删除 M3U/TXT 直播源、原生 UDP/RTP 组播直连、多源同名频道自动合并多线路、分组筛选、快速搜台、卡片必显台标/电视台名与 4K/组播徽章，以及播放卡顿自动故障切源。\n- **全页面液态玻璃（Liquid Glass）**：移动端顶部悬浮栏、平台胶囊轨与底部 Dock 覆盖发现、遥控、历史、设置全页面，滑动内容实时透出毛玻璃。\n- **移动端交互精炼**：搜索页键盘防顶出（adjustResize + 自动收起底栏）、双列紧凑切源弹窗、双击底部「发现」一键回影视板块、「🔥 近期国内热门」每日热榜自动更新。\n- **设置页重构**：3×2 紧凑主题配色网格、TVBox 视频源默认折叠、去除网络代理设置、在线更新移至底部。",
   "assets": [
     {
-      "name": "AuraTV-HD-Tablet-v1.3.1.apk",
-      "size": 24444361,
-      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.3.1/AuraTV-HD-Tablet-v1.3.1.apk"
+      "name": "AuraTV-HD-Tablet-v1.3.2.apk",
+      "size": 24478581,
+      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.3.2/AuraTV-HD-Tablet-v1.3.2.apk"
     },
     {
-      "name": "AuraTV-Mobile-v1.3.1.apk",
-      "size": 24447741,
-      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.3.1/AuraTV-Mobile-v1.3.1.apk"
+      "name": "AuraTV-Mobile-v1.3.2.apk",
+      "size": 24484985,
+      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.3.2/AuraTV-Mobile-v1.3.2.apk"
     },
     {
-      "name": "AuraTV-TV-v1.3.1.apk",
-      "size": 24447709,
-      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.3.1/AuraTV-TV-v1.3.1.apk"
+      "name": "AuraTV-TV-v1.3.2.apk",
+      "size": 24483453,
+      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.3.2/AuraTV-TV-v1.3.2.apk"
     }
   ]
 }
