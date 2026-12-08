@@ -1,12 +1,22 @@
 {
-  "tag_name": "v1.2.6",
-  "name": "MY TV v1.2.6 (电视版播放与操控大升级)",
-  "body": "## MY TV v1.2.6（电视 / 投影仪专版升级）\n- 修复频繁播放出错：ExoPlayer 跨协议重定向、硬件解码回退、自动重试与多线路自动切换\n- 修复在线下载更新 conversion 格式化报错\n- 同名多源历史自动合并 + 跨源同步播放进度\n- 搜索自动弹出键盘 + 最近搜索历史\n- 彻底移除 YouTube 入口\n- 选集支持正序 / 倒序切换，并完整显示综艺日期不截断\n- 播放器去除上下键误触切集，新增丝滑快进快退预览卡片与遥控直达底部选集/换源/画质/倍速栏",
+  "tag_name": "v1.3.0",
+  "name": "AuraTV v1.3.0 (全新品牌 · 三色棱镜图标 & 三端同步发布)",
+  "body": "## AuraTV v1.3.0 · 全新品牌与三色棱镜视觉升级\n- 全新品牌名：**AuraTV**（电视版 / 手机版）& **AuraTV HD**（平板专版）\n- 全新桌面图标与 Android TV 16:9 横幅：多源聚合三色棱镜（Prism Hub）矢量图标，并统一调整应用内瓷白主题配色与三色棱镜渐变徽章\n- 手机版同步升级：底部单手搜索框 + 自动弹出键盘 + 搜索中加载动画卡片 + 最近搜索历史 + 选集倒序与完整日期展示 + 合并多源历史与进度续播\n- 电视版同步内置：播放稳定性全面修复、在线更新 conversion 修复、防误触切集、丝滑快进快退预览卡片与遥控直达底部功能栏",
   "assets": [
     {
-      "name": "MY-TV-TV-v1.2.6.apk",
-      "size": 24304857,
-      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.2.6/MY-TV-TV-v1.2.6.apk"
+      "name": "AuraTV-HD-Tablet-v1.3.0.apk",
+      "size": 24311885,
+      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.3.0/AuraTV-HD-Tablet-v1.3.0.apk"
+    },
+    {
+      "name": "AuraTV-Mobile-v1.3.0.apk",
+      "size": 24317273,
+      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.3.0/AuraTV-Mobile-v1.3.0.apk"
+    },
+    {
+      "name": "AuraTV-TV-v1.3.0.apk",
+      "size": 24316909,
+      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.3.0/AuraTV-TV-v1.3.0.apk"
     }
   ]
 }
