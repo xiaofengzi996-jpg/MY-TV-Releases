@@ -1,22 +1,22 @@
 {
-  "tag_name": "v1.3.0",
-  "name": "AuraTV v1.3.0 (全新品牌 · 三色棱镜图标 & 三端同步发布)",
-  "body": "## AuraTV v1.3.0 · 全新品牌与三色棱镜视觉升级\n- 全新品牌名：**AuraTV**（电视版 / 手机版）& **AuraTV HD**（平板专版）\n- 全新桌面图标与 Android TV 16:9 横幅：多源聚合三色棱镜（Prism Hub）矢量图标，并统一调整应用内瓷白主题配色与三色棱镜渐变徽章\n- 手机版同步升级：底部单手搜索框 + 自动弹出键盘 + 搜索中加载动画卡片 + 最近搜索历史 + 选集倒序与完整日期展示 + 合并多源历史与进度续播\n- 电视版同步内置：播放稳定性全面修复、在线更新 conversion 修复、防误触切集、丝滑快进快退预览卡片与遥控直达底部功能栏",
+  "tag_name": "v1.3.1",
+  "name": "AuraTV v1.3.1 (直播实时弹幕 · 影视聚合升级 · 三端棱镜视觉统一)",
+  "body": "## AuraTV v1.3.1 · 直播实时弹幕 & 三端视觉全面统一\n- **三平台直播实时弹幕**：斗鱼直播（WSS 彩色弹幕）、B站直播（彩色弹幕 / SC / 礼物）、抖音直播（实时聊天 / 礼物）全面支持 60fps 滚动弹幕同步与一键开关。\n- **人人资源无缝并入影视板块**：隐藏独立「人人」栏目，美剧/韩剧/华语剧等高清专线资源自动聚合至「影视」搜索与分类。\n- **彻底移除 YouTube**：全端与网页预览移除 YouTube 栏目及残留入口。\n- **三端 Logo 图标与配色统一**：TV / 手机 / 平板 / 桌面预览顶栏左侧全部更换为三色棱镜 App 图标，统一采用「棱镜极夜 / 棱镜瓷白」配色，手机端对齐 TV 悬浮玻璃影院布局。",
   "assets": [
     {
-      "name": "AuraTV-HD-Tablet-v1.3.0.apk",
-      "size": 24311885,
-      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.3.0/AuraTV-HD-Tablet-v1.3.0.apk"
+      "name": "AuraTV-HD-Tablet-v1.3.1.apk",
+      "size": 24444361,
+      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.3.1/AuraTV-HD-Tablet-v1.3.1.apk"
     },
     {
-      "name": "AuraTV-Mobile-v1.3.0.apk",
-      "size": 24317273,
-      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.3.0/AuraTV-Mobile-v1.3.0.apk"
+      "name": "AuraTV-Mobile-v1.3.1.apk",
+      "size": 24447741,
+      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.3.1/AuraTV-Mobile-v1.3.1.apk"
     },
     {
-      "name": "AuraTV-TV-v1.3.0.apk",
-      "size": 24316909,
-      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.3.0/AuraTV-TV-v1.3.0.apk"
+      "name": "AuraTV-TV-v1.3.1.apk",
+      "size": 24447709,
+      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.3.1/AuraTV-TV-v1.3.1.apk"
     }
   ]
 }
