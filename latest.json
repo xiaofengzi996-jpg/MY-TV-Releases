@@ -1,22 +1,22 @@
-﻿{
-  "tag_name": "v1.2.1",
-  "name": "MY TV v1.2.1 (三端加速检查更新 & 在线安装)",
-  "body": "## MY TV v1.2.1\n- 三端（电视版 / 手机版 / 平板 HD）支持多节点竞速检查更新\n- 支持加速镜像流式下载与一键系统安装\n- 手机版 MarcoMovie 液态玻璃风格 + 扫码遥控 + 电视历史同步\n- 平板 HD 专版左侧毛玻璃导航 + 底部悬浮搜索框",
+{
+  "tag_name": "v1.2.5",
+  "name": "MY TV v1.2.5 (电视遥控导航修复 & 三端同步发布)",
+  "body": "## MY TV v1.2.5\n- 电视/投影仪端修复遥控器上下焦点导航与播放器按键响应\n- 放大电视端悬浮导航栏、焦点可见度与整体界面（+8%）\n- 三端（电视版 / 手机版 / 平板 HD）统一支持多节点竞速检查更新与在线安装",
   "assets": [
     {
-      "name": "MY-TV-HD-Tablet-v1.2.1.apk",
-      "size": 24276505,
-      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.2.1/MY-TV-HD-Tablet-v1.2.1.apk"
+      "name": "MY-TV-HD-Tablet-v1.2.5.apk",
+      "size": 24280517,
+      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.2.5/MY-TV-HD-Tablet-v1.2.5.apk"
     },
     {
-      "name": "MY-TV-Mobile-v1.2.1.apk",
-      "size": 24276997,
-      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.2.1/MY-TV-Mobile-v1.2.1.apk"
+      "name": "MY-TV-Mobile-v1.2.5.apk",
+      "size": 24280309,
+      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.2.5/MY-TV-Mobile-v1.2.5.apk"
     },
     {
-      "name": "MY-TV-TV-v1.2.1.apk",
-      "size": 24276765,
-      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.2.1/MY-TV-TV-v1.2.1.apk"
+      "name": "MY-TV-TV-v1.2.5.apk",
+      "size": 24280565,
+      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.2.5/MY-TV-TV-v1.2.5.apk"
     }
   ]
 }
