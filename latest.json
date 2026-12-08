@@ -1,22 +1,12 @@
 {
-  "tag_name": "v1.2.5",
-  "name": "MY TV v1.2.5 (电视遥控导航修复 & 三端同步发布)",
-  "body": "## MY TV v1.2.5\n- 电视/投影仪端修复遥控器上下焦点导航与播放器按键响应\n- 放大电视端悬浮导航栏、焦点可见度与整体界面（+8%）\n- 三端（电视版 / 手机版 / 平板 HD）统一支持多节点竞速检查更新与在线安装",
+  "tag_name": "v1.2.6",
+  "name": "MY TV v1.2.6 (电视版播放与操控大升级)",
+  "body": "## MY TV v1.2.6（电视 / 投影仪专版升级）\n- 修复频繁播放出错：ExoPlayer 跨协议重定向、硬件解码回退、自动重试与多线路自动切换\n- 修复在线下载更新 conversion 格式化报错\n- 同名多源历史自动合并 + 跨源同步播放进度\n- 搜索自动弹出键盘 + 最近搜索历史\n- 彻底移除 YouTube 入口\n- 选集支持正序 / 倒序切换，并完整显示综艺日期不截断\n- 播放器去除上下键误触切集，新增丝滑快进快退预览卡片与遥控直达底部选集/换源/画质/倍速栏",
   "assets": [
     {
-      "name": "MY-TV-HD-Tablet-v1.2.5.apk",
-      "size": 24280517,
-      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.2.5/MY-TV-HD-Tablet-v1.2.5.apk"
-    },
-    {
-      "name": "MY-TV-Mobile-v1.2.5.apk",
-      "size": 24280309,
-      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.2.5/MY-TV-Mobile-v1.2.5.apk"
-    },
-    {
-      "name": "MY-TV-TV-v1.2.5.apk",
-      "size": 24280565,
-      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.2.5/MY-TV-TV-v1.2.5.apk"
+      "name": "MY-TV-TV-v1.2.6.apk",
+      "size": 24304857,
+      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.2.6/MY-TV-TV-v1.2.6.apk"
     }
   ]
 }
