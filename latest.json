@@ -1,22 +1,22 @@
 {
-  "tag_name": "v1.3.2",
-  "name": "AuraTV v1.3.2 (液态玻璃全屏浮层 · VsTV 电视直播升级 · 移动端精炼)",
-  "body": "## AuraTV v1.3.2 · 液态玻璃浮层 & VsTV 电视直播升级\n- **VsTV 风格电视直播中心**：支持自定义添加/删除 M3U/TXT 直播源、原生 UDP/RTP 组播直连、多源同名频道自动合并多线路、分组筛选、快速搜台、卡片必显台标/电视台名与 4K/组播徽章，以及播放卡顿自动故障切源。\n- **全页面液态玻璃（Liquid Glass）**：移动端顶部悬浮栏、平台胶囊轨与底部 Dock 覆盖发现、遥控、历史、设置全页面，滑动内容实时透出毛玻璃。\n- **移动端交互精炼**：搜索页键盘防顶出（adjustResize + 自动收起底栏）、双列紧凑切源弹窗、双击底部「发现」一键回影视板块、「🔥 近期国内热门」每日热榜自动更新。\n- **设置页重构**：3×2 紧凑主题配色网格、TVBox 视频源默认折叠、去除网络代理设置、在线更新移至底部。",
-  "assets": [
-    {
-      "name": "AuraTV-HD-Tablet-v1.3.2.apk",
-      "size": 24478581,
-      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.3.2/AuraTV-HD-Tablet-v1.3.2.apk"
-    },
-    {
-      "name": "AuraTV-Mobile-v1.3.2.apk",
-      "size": 24484985,
-      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.3.2/AuraTV-Mobile-v1.3.2.apk"
-    },
-    {
-      "name": "AuraTV-TV-v1.3.2.apk",
-      "size": 24483453,
-      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.3.2/AuraTV-TV-v1.3.2.apk"
-    }
-  ]
+    "body":  "## AuraTV v1.3.3 · 播放体验全面升级 \u0026 液态玻璃重设计\n\n### 移动端手势与播控升级\n- **全手势播控 + 居中液态玻璃实时提示**：长按画布 2.0x 倍速（松手恢复）、左侧上下滑调亮度、右侧上下滑调音量、左右横滑精准拖进度，松手提示自动消失。\n- **单击 / 双击交互**：单击画面呼出或隐藏控制栏，双击画面快速暂停 / 继续播放。\n- **横屏防误触锁屏**：横屏播放新增左侧悬浮锁屏按钮，锁定屏幕方向并隐藏其余控件及手势防止误触，轻点仅浮现解锁按钮。\n- **跳过片头 / 跳过片尾**：底部新增「片头/片尾」快捷设置（支持快捷预设、±5s 微调及以当前进度/剩余时长一键设置），按剧集自动记忆，换集自动跳过片头、播至片尾自动切下一集。\n- **无色液态玻璃（Liquid Glass）视觉统一**：桌面与 TV 顶栏去底栏悬浮 + 无色通透液态玻璃选中放大透镜与大间距布局；播放器底部选集、画质、倍速、换源、音量全面升级液态玻璃质感。\n\n### 播放稳定性与多源体验修复\n- **修复中途报「视频格式异常」**：修复 Go 代理层对 AES-128 加密 HLS 分片误判图片头截断密文的根因，并优化广告过滤对有效 #EXT-X-DISCONTINUITY 边界的保留。\n- **断流自动静默续播 \u0026 重试修复**：代理层增加上游分片 3 次自动重试与 25s 超时保护；播放器支持断流自动静默重新解析新流并续播，修复点击「重试当前源」无效果问题。\n- **播中直搜换源 + 进度同步 + 单条历史去重**：报错页与控制栏均可直接全网搜索其他视频源并自动匹配同集、同步当前播放进度；跨源观看同一部剧集在历史记录中物理合并为唯一一条。",
+    "tag_name":  "v1.3.3",
+    "name":  "AuraTV v1.3.3 (手势播控 · 横屏锁屏 · 跳过片头片尾 · 无色液态玻璃 · 断流自动续播)",
+    "assets":  [
+                   {
+                       "browser_download_url":  "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.3.3/AuraTV-TV-v1.3.3.apk",
+                       "name":  "AuraTV-TV-v1.3.3.apk",
+                       "size":  24794025
+                   },
+                   {
+                       "browser_download_url":  "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.3.3/AuraTV-Mobile-v1.3.3.apk",
+                       "name":  "AuraTV-Mobile-v1.3.3.apk",
+                       "size":  24789461
+                   },
+                   {
+                       "browser_download_url":  "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.3.3/AuraTV-HD-Tablet-v1.3.3.apk",
+                       "name":  "AuraTV-HD-Tablet-v1.3.3.apk",
+                       "size":  24789481
+                   }
+               ]
 }
