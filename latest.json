@@ -1,22 +1,25 @@
 {
-    "body":  "## AuraTV v1.4.0 · 毛玻璃液态玻璃 · 猜你想看 · 直播视觉升级 · 断点续播\n\n### 视觉与材质全面进化\n- **毛玻璃 + 液态玻璃（Frosted + Liquid Glass）**：Android 12+ 引入 Haze `28.dp` 实时背景高斯模糊与微噪点，叠加顶部镜面高光镀膜与四段式方向性高光边框；播放器控制胶囊、左侧频道抽屉、弹窗与内嵌胶囊全面同步通透雾感材质；Web 预览页同步升级。\n- **手机端两级导航与防遮挡**：一级平台栏采用单色高对比悬浮分段胶囊，二级频道栏采用无框极简下划线文本条；顶部浮动栏动态测量高度并自适应留白，彻底消除红果 / B站 / 抖音 / 直播首屏顶部遮挡。\n\n### 发现页与直播体验重设计\n- **手机端「猜你想看」**：去除底部冗长热播影视榜，在「近期国内热门」上方新增紧凑的「猜你想看」个性化推荐条，结合观看历史与收藏偏好智能混合推荐影视、短剧与直播频道（支持「换一批」）。\n- **电视直播频道专属演播室封面**：为央视（CCTV-1~17/4K）、各大卫视（湖南/浙江/东方/江苏/北京/广东等）、港台（TVB/凤凰）、体育、电影、新闻、纪录等频道定制独立渐变光影主题封面，告别泛白单调卡片。\n\n### 断点续播与跨端体验增强\n- **全端断点续播直达**：TV / 手机 / 平板 HD / Web 端详情页自动识别最近观看记录，主按钮直接显示「继续播放 · 第 X 集 MM:SS」，一键直达上次观看集数与时间点（已看完当前集时自动顺延下一集），选集列表中高亮「上次」剧集。\n- **精准定位与实时保存**：ExoPlayer 起播直接定位目标进度并提示「已断点续播至 MM:SS」，播放进度每 5 秒保存并即时刷新内存历史状态。\n- **跨端接力与离线容错**：手机播放器支持「一键接力电视」与双向进度同步；内置 Feed 磁盘缓存与友好错误提示，弱网切换更稳健。\n",
-    "tag_name":  "v1.4.0",
-    "name":  "AuraTV v1.4.0 (毛玻璃液态玻璃 · 猜你想看 · 演播室直播封面 · 断点续播 · 跨端接力)",
-    "assets":  [
-                   {
-                       "browser_download_url":  "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.4.0/AuraTV-TV-v1.4.0.apk",
-                       "name":  "AuraTV-TV-v1.4.0.apk",
-                       "size":  34060862
-                   },
-                   {
-                       "browser_download_url":  "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.4.0/AuraTV-Mobile-v1.4.0.apk",
-                       "name":  "AuraTV-Mobile-v1.4.0.apk",
-                       "size":  34060778
-                   },
-                   {
-                       "browser_download_url":  "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.4.0/AuraTV-HD-Tablet-v1.4.0.apk",
-                       "name":  "AuraTV-HD-Tablet-v1.4.0.apk",
-                       "size":  34059370
-                   }
-               ]
+  "tag_name": "v1.4.5",
+  "name": "AuraTV v1.4.5",
+  "body": "**升级前请注意**　v1.4.5 使用本次测试版的签名，与 GitHub v1.4.0 手机版签名不同。使用旧签名的设备无法直接覆盖安装。请先备份本地数据，卸载会清除本机登录、收藏、历史记录和设置。已安装 1.4.5 测试版的设备无需重复安装。\n\n## AuraTV 1.4.5\n\n- 推荐页提前查询影片详情，并行核对片名、季数和主创信息，减少等待和误匹配。\n- 手机和平板支持在标题、卡片和空白区域左右滑动切换栏目，保留横向片单滚动。\n- B 站「稍后再看」和「关注动态」按各自列表连播，避免全局待播插队。\n- 待播列表支持跨设备同步、置顶和右滑移除，可下载允许离线观看的视频。\n- 优化设备发现、跨屏续播、遥控操作、平板历史布局，以及选集面板的毛玻璃效果。\n\n## 下载与安装\n\n| 设备 | 安装包 |\n| --- | --- |\n| 安卓手机 | AuraTV-Mobile-v1.4.5.apk |\n| 安卓平板 | AuraTV-HD-Tablet-v1.4.5.apk |\n| 安卓电视、投影仪 | AuraTV-TV-v1.4.5.apk |\n\n支持 Android 7.0 及以上 ARM 设备。请按设备类型选择安装包。安装包使用项目现有调试签名配置。\n\n手机和平板已使用同版本调试构建进行真机验证。电视及投影仪版完成构建，尚未在投影仪上验证本次发布包。",
+  "assets": [
+    {
+      "name": "AuraTV-HD-Tablet-v1.4.5.apk",
+      "size": 25662295,
+      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.4.5/AuraTV-HD-Tablet-v1.4.5.apk",
+      "digest": "sha256:e2af7f836fa49b4fdcfaa235c75eefd282b8ee943e1f6bbbad100c07b3e9286c"
+    },
+    {
+      "name": "AuraTV-Mobile-v1.4.5.apk",
+      "size": 25662455,
+      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.4.5/AuraTV-Mobile-v1.4.5.apk",
+      "digest": "sha256:1c95f77bd9952b5141e7bc6bed5e54dc06f24913c200717f1eedc64602a8a47f"
+    },
+    {
+      "name": "AuraTV-TV-v1.4.5.apk",
+      "size": 25661615,
+      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.4.5/AuraTV-TV-v1.4.5.apk",
+      "digest": "sha256:f6155f1c92077045126a1b9a293972aacb64996b84d40af562290d79d70868fe"
+    }
+  ]
 }
