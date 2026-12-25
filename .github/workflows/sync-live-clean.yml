@@ -1,0 +1,98 @@
+name: Daily Sync Clean Live TV Source
+
+on:
+  schedule:
+    - cron: '30 20 * * *' # Daily 04:30 Beijing Time (UTC+8)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch and filter Collect-IPTV into live-clean.m3u
+        run: |
+          python3 - << 'EOF'
+          import urllib.request
+
+          MIRRORS = [
+              "https://raw.githubusercontent.com/zilong7728/Collect-IPTV/main/best_sorted.m3u",
+              "https://testingcf.jsdelivr.net/gh/zilong7728/Collect-IPTV@main/best_sorted.m3u",
+          ]
+          BAD_PATS = (
+              "101.35.240.114:88/live.php",
+              "107.150.60.122/",
+              "63.141.230.178",
+              "/gslb/zbdq",
+              "38.75.136.137",
+              "/gslb/dsdq",
+              "74.91.26.218",
+              "198.204.228.26",
+              "204.12.221.218:8181/3m1080p",
+          )
+          BAD_GROUPS = ("更新时间", "公告", "广告", "免责", "扫码", "声明")
+
+          raw = ""
+          for url in MIRRORS:
+              try:
+                  req = urllib.request.Request(url, headers={"User-Agent": "AuraTV-LiveSync/1.0"})
+                  with urllib.request.urlopen(req, timeout=20) as resp:
+                      if resp.status == 200:
+                          raw = resp.read().decode("utf-8", errors="ignore")
+                          if "#EXTINF" in raw:
+                              print(f"Fetched from {url} ({len(raw)} chars)")
+                              break
+              except Exception as e:
+                  print(f"Mirror failed {url}: {e}")
+
+          if "#EXTINF" not in raw:
+              raise SystemExit("Failed to fetch valid Collect-IPTV playlist")
+
+          out = ["#EXTM3U", "# AuraTV Clean Live TV Source (Auto-synced from zilong7728/Collect-IPTV)"]
+          kept, dropped = 0, 0
+          cur_extinf = ""
+          for raw_line in raw.replace("\r\n", "\n").split("\n"):
+              line = raw_line.strip()
+              if not line or line.startswith("#EXTM3U"):
+                  continue
+              if line.startswith("#EXTINF"):
+                  cur_extinf = line
+                  continue
+              if line.startswith("#"):
+                  continue
+              if cur_extinf and (line.startswith("http://") or line.startswith("https://")):
+                  lu = line.lower()
+                  is_bad = any(p in lu for p in BAD_PATS) or any(g in cur_extinf for g in BAD_GROUPS)
+                  if is_bad:
+                      dropped += 1
+                  else:
+                      out.append(cur_extinf)
+                      out.append(line)
+                      kept += 1
+                  cur_extinf = ""
+
+          if kept < 50:
+              raise SystemExit(f"Too few valid channels kept ({kept}), aborting update")
+
+          with open("live-clean.m3u", "w", encoding="utf-8", newline="\n") as f:
+              f.write("\n".join(out) + "\n")
+          print(f"Wrote live-clean.m3u: kept={kept}, dropped={dropped}")
+          EOF
+
+      - name: Commit updated live-clean.m3u and purge jsDelivr CDN
+        run: |
+          if [ -n "$(git status --porcelain live-clean.m3u)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add live-clean.m3u
+            git commit -m "chore: daily auto-sync clean live-clean.m3u from Collect-IPTV"
+            git push
+            curl -fsS --max-time 10 "https://purge.jsdelivr.net/gh/xiaofengzi996-jpg/MY-TV-Releases@main/live-clean.m3u" || true
+          else
+            echo "live-clean.m3u is already up to date."
+          fi
