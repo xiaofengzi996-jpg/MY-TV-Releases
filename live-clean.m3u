@@ -1,5 +1,5 @@
 #EXTM3U
-# AuraTV Clean Live TV Source (Filtered from zilong7728/Collect-IPTV)
+# AuraTV Clean Live TV Source (Auto-synced from zilong7728/Collect-IPTV)
 #EXTINF:-1 tvg-name="CCTV5+" tvg-logo="https://live.fanmingming.cn/tv/CCTV5+.png" group-title="央视频道",CCTV5+
 http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV13" tvg-logo="https://live.fanmingming.cn/tv/CCTV13.png" group-title="央视频道",CCTV13
