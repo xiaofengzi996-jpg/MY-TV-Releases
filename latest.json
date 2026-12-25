@@ -1,25 +1,25 @@
 {
-  "tag_name": "v1.4.5",
-  "name": "AuraTV v1.4.5",
-  "body": "**升级前请注意**　v1.4.5 使用本次测试版的签名，与 GitHub v1.4.0 手机版签名不同。使用旧签名的设备无法直接覆盖安装。请先备份本地数据，卸载会清除本机登录、收藏、历史记录和设置。已安装 1.4.5 测试版的设备无需重复安装。\n\n## AuraTV 1.4.5\n\n- 推荐页提前查询影片详情，并行核对片名、季数和主创信息，减少等待和误匹配。\n- 手机和平板支持在标题、卡片和空白区域左右滑动切换栏目，保留横向片单滚动。\n- B 站「稍后再看」和「关注动态」按各自列表连播，避免全局待播插队。\n- 待播列表支持跨设备同步、置顶和右滑移除，可下载允许离线观看的视频。\n- 优化设备发现、跨屏续播、遥控操作、平板历史布局，以及选集面板的毛玻璃效果。\n\n## 下载与安装\n\n| 设备 | 安装包 |\n| --- | --- |\n| 安卓手机 | AuraTV-Mobile-v1.4.5.apk |\n| 安卓平板 | AuraTV-HD-Tablet-v1.4.5.apk |\n| 安卓电视、投影仪 | AuraTV-TV-v1.4.5.apk |\n\n支持 Android 7.0 及以上 ARM 设备。请按设备类型选择安装包。安装包使用项目现有调试签名配置。\n\n手机和平板已使用同版本调试构建进行真机验证。电视及投影仪版完成构建，尚未在投影仪上验证本次发布包。",
+  "tag_name": "v1.4.7",
+  "name": "AuraTV v1.4.7",
+  "body": "## AuraTV 1.4.7\n\n### 视觉与交互全面升级\n- **全新视觉设计体系（AuraTokens）**：统一圆角、字阶、语义配色与三层玻璃层级，首次安装默认关闭液态玻璃并跟随系统深浅色。\n- **120Hz 高刷与丝滑交互**：适配 120Hz 最高刷新率；首页顶部平台切换滑块改为纯 GPU Transform，左右切页掉帧率压至 3.8%；全面去除海报、圆形按钮与待播列表按下时的多余阴影。\n- **细节与动效优化**：重构详情页进出场连续缩放淡出动效、修复圆形搜索按钮六边形阴影及「片源管理」主按钮文字显隐问题，重排「我的片库」栏目按钮布局。\n\n### 离线缓存与视频解析下载\n- **完整离线下载管理**：新增下载管理中心，支持实时进度/网速显示、暂停/断点续传、删除与离线播放，支持粘贴 MP4/M3U8/抖音/B站链接解析下载。\n- **全场景一键缓存**：播放器顶部/底部 HUD、详情页以及待播中心视频右侧均加入「缓存」按钮，支持抖音视频秒速直存；TVBox 站点失效（502）时自动跨站回退拉流，首页继续观看失效条目自动跨站恢复。\n- **待播中心 120Hz 跟手拖拽排序**：长按上下拖动 1:1 锁定手指零跳动，松手弹簧平滑归位。\n\n## 下载与安装\n\n| 设备 | 安装包 |\n| --- | --- |\n| 安卓手机 | AuraTV-Mobile-v1.4.7.apk |\n| 安卓平板 | AuraTV-HD-Tablet-v1.4.7.apk |\n| 安卓电视、投影仪 | AuraTV-TV-v1.4.7.apk |\n\n支持 Android 7.0 及以上 ARM 设备，沿用与 v1.4.5/v1.4.6 相同的应用签名，可直接覆盖升级或通过应用内「检查更新」在线升级。",
   "assets": [
     {
-      "name": "AuraTV-HD-Tablet-v1.4.5.apk",
-      "size": 25662295,
-      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.4.5/AuraTV-HD-Tablet-v1.4.5.apk",
-      "digest": "sha256:e2af7f836fa49b4fdcfaa235c75eefd282b8ee943e1f6bbbad100c07b3e9286c"
+      "name": "AuraTV-HD-Tablet-v1.4.7.apk",
+      "size": 26873553,
+      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.4.7/AuraTV-HD-Tablet-v1.4.7.apk",
+      "digest": "sha256:7e1c73e75540d8ef6dc4d8f626c7a0e754cc0700dc40871dc44df30bc8f1eed5"
     },
     {
-      "name": "AuraTV-Mobile-v1.4.5.apk",
-      "size": 25662455,
-      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.4.5/AuraTV-Mobile-v1.4.5.apk",
-      "digest": "sha256:1c95f77bd9952b5141e7bc6bed5e54dc06f24913c200717f1eedc64602a8a47f"
+      "name": "AuraTV-Mobile-v1.4.7.apk",
+      "size": 26866909,
+      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.4.7/AuraTV-Mobile-v1.4.7.apk",
+      "digest": "sha256:e748267559d3e33de0089ee939c60d622d54445209f2297903dfce3b0d5dd0c2"
     },
     {
-      "name": "AuraTV-TV-v1.4.5.apk",
-      "size": 25661615,
-      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.4.5/AuraTV-TV-v1.4.5.apk",
-      "digest": "sha256:f6155f1c92077045126a1b9a293972aacb64996b84d40af562290d79d70868fe"
+      "name": "AuraTV-TV-v1.4.7.apk",
+      "size": 26867449,
+      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.4.7/AuraTV-TV-v1.4.7.apk",
+      "digest": "sha256:784e6a972888852c46f3128d1842ef8d48b5921b04004d9e2eeef7cb2b08afb6"
     }
   ]
 }
