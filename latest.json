@@ -1,25 +1,25 @@
 {
-  "tag_name": "v1.4.8",
-  "name": "AuraTV v1.4.8",
-  "body": "## AuraTV 1.4.8\n\n### 三端视觉与交互升级（参考 MarcoMovie）\n- **影院深色与雪花石浅色双主题**：深色升级为影院黑（`#101318` / `#1B212A` / `#222A34`），浅色升级为雪花石（`#F6F7FA` / `#FFFFFF`），统一默认品牌蓝与纯文字媒体规格徽章（`8K` / `4K` / `HDR10+` / `DV` / `ATMOS` / `1080P`）。\n- **投影仪 / 电视端**：新增 `AuraTvAmbientBackdrop` 影院柔和氛围光与 `#F4F7FA` 10-Foot 白色高对比焦点框，海报角标同步升级。\n- **平板 HD 端**：横屏自动切换 78dp 左侧自适应纯触控导航栏（自动隐藏底部 Dock 释放纵向观影空间），保留竖屏与手机端底部 4 栏 Dock + 独立搜索球。\n\n### 直播纯净源与 M3U8 博彩插播广告自动切除\n- **电视直播防广告劫持四级优先级**：用户自定义源 > `live-clean.m3u`（每日自动从 `Collect-IPTV` 同步并过滤） > 内置源 > 降级垫底的广告中转节点；「片源管理 → 一键同步新源」同步刷新纯净直播频道表。\n- **M3U8 同目录博彩插播广告自动切除**：新增文件名模式/哈希突变识别、`#EXT-X-KEY` 加密状态突变识别与中段 `DISCONTINUITY` 夹心连续序号桥接切除，自动无感跳过采集站插播博彩广告。\n\n## 下载与安装\n\n| 设备 | 安装包 |\n| --- | --- |\n| 安卓手机 | AuraTV-Mobile-v1.4.8.apk |\n| 安卓平板 | AuraTV-HD-Tablet-v1.4.8.apk |\n| 安卓电视、投影仪 | AuraTV-TV-v1.4.8.apk |\n\n支持 Android 7.0 及以上 ARM 设备，沿用既有签名，支持直接覆盖升级或通过应用内「设置 → 检查更新」在线升级。",
-  "assets": [
-    {
-      "name": "AuraTV-HD-Tablet-v1.4.8.apk",
-      "size": 26887881,
-      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.4.8/AuraTV-HD-Tablet-v1.4.8.apk",
-      "digest": "sha256:36cd81cbcb35d77b22db63eb5aa18627b2019acb5388e76d2ecf99d37c1b8f50"
-    },
-    {
-      "name": "AuraTV-Mobile-v1.4.8.apk",
-      "size": 26882909,
-      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.4.8/AuraTV-Mobile-v1.4.8.apk",
-      "digest": "sha256:cedfca2c403ca68bc79eeffed0fa5fea9e20579fd937eb157c9d204c6a28444b"
-    },
-    {
-      "name": "AuraTV-TV-v1.4.8.apk",
-      "size": 26879877,
-      "browser_download_url": "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.4.8/AuraTV-TV-v1.4.8.apk",
-      "digest": "sha256:21af0d87a6b70faa54747cc0bace216ec4eb235a8d02b53e4ac9ad35cba8ff59"
-    }
-  ]
+    "tag_name":  "v1.4.9",
+    "name":  "AuraTV v1.4.9",
+    "body":  "## AuraTV 1.4.9\n\n### 全新网盘挂载、自动刮削与播放加速\n- **源与资源卡包新增「网盘」堆叠卡片**：支持 **WebDAV / 私有 NAS、阿里云盘、夸克网盘**，已挂载网盘自动排在最前方完整展示，未登录网盘在后方一键发起挂载。\n- **无密快捷登录**：阿里云盘支持原生扫码登录与手机端一键跳转阿里云盘 App 授权（并支持 Refresh Token 轮换自动加密回写）；夸克网盘支持内置全屏网页授权自动采集 Cookie，凭据采用 AES-256-GCM 仅本地加密隔离存储。\n- **自动刮削与字幕**：自动解析片名/年份/季集与 4K/HDR/杜比视界规格，优先读取同目录 NFO 并通过豆瓣与可选 TMDB 补全高清封面与简介，自动匹配同目录及 Subs/ 外挂字幕（.srt / .ass / .vtt）。\n- **Range 多线程加速与防风控**：内置本地回环分片预取代理（防风控单线 / 均衡 2x / 极速 4x），支持网盘限流自动降速保护、412/403 脏 Cookie 剥离与直链过期无感续签。\n\n### 首页、详情页与直播体验全面升级\n- **首页与设置重构**：精简首页核心区块，支持「今日热门」跨栏目（影视/红果/B站/抖音）混排与游标分页无限换一批；设置页升级为分组卡片与独立二级页，「显示遥控导航入口」直置一级页，「缓存、备份与诊断」及「我的设备」手动配对均重构为统一清爽布局。\n- **详情页极速起播与交互**：新增多源竞速解析与流式搜索，详情页线路支持一级平铺单行直选，简介支持原地平滑展开零跳变；修复离线剧集按集数正序自动连播下一集，删除缓存与移除片源均增加二次确认。\n- **电视直播与去广告增强**：新增顶部 16:9 实时预览小窗与双栏地区选台，重构「我的频道」实心双列小卡片网格；彻底清理公网广告劫持直播源，新增 M3U8 混淆切片中段定长插播广告精准过滤规则。\n- **视觉与动效打磨**：修复浅/深色切换时顶部状态栏图标同步与按钮圆心扩散动效，去除多处按钮渐变与多余按压杂影。\n\n## 下载与安装\n\n| 设备 | 安装包 |\n| --- | --- |\n| 安卓手机 | AuraTV-Mobile-v1.4.9.apk |\n| 安卓平板 | AuraTV-HD-Tablet-v1.4.9.apk |\n| 安卓电视、投影仪 | AuraTV-TV-v1.4.9.apk |\n\n支持 Android 7.0 及以上 ARM 设备，沿用既有签名，支持直接覆盖升级或通过应用内「设置 → 检查更新」在线升级。",
+    "assets":  [
+                   {
+                       "name":  "AuraTV-HD-Tablet-v1.4.9.apk",
+                       "size":  27283025,
+                       "browser_download_url":  "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.4.9/AuraTV-HD-Tablet-v1.4.9.apk",
+                       "digest":  "sha256:c6ca2d42a50beef306255cf53bd33ac37516f7a13920a4fed2a00cc7af5cf7bd"
+                   },
+                   {
+                       "name":  "AuraTV-Mobile-v1.4.9.apk",
+                       "size":  27282165,
+                       "browser_download_url":  "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.4.9/AuraTV-Mobile-v1.4.9.apk",
+                       "digest":  "sha256:c65eb9e730f6e40eafcb2c46021551c2f123fda7a8e032a21c3e55e19fdea9ff"
+                   },
+                   {
+                       "name":  "AuraTV-TV-v1.4.9.apk",
+                       "size":  27278469,
+                       "browser_download_url":  "https://github.com/xiaofengzi996-jpg/MY-TV-Releases/releases/download/v1.4.9/AuraTV-TV-v1.4.9.apk",
+                       "digest":  "sha256:836d806d3db3628e5ea5e696fee85109d0ada5dcdc6975333a1dccc60422a9be"
+                   }
+               ]
 }
